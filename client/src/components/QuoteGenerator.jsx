@@ -11,7 +11,7 @@ export default function QuoteGenerator() {
     try {
       setLoading(true);
       setError("");
-      const res = await axios.get("https://infohub-backend.onrender.com/api/quote");
+      const res = await axios.get("https://infohub-challenge-6mlj.onrender.com/api/quote");
       setQuote(res.data);
     } catch {
       setError("Failed to fetch quote.");

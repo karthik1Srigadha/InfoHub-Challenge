@@ -12,7 +12,7 @@ export default function WeatherModule() {
     try {
       setLoading(true);
       setError("");
-      const res = await axios.get("https://infohub-backend.onrender.com/api/weather");
+      const res = await axios.get("https://infohub-challenge-6mlj.onrender.com/api/weather");
 
       setData(res.data);
     } catch {

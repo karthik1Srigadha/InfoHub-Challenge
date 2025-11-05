@@ -12,7 +12,7 @@ export default function CurrencyConverter() {
     try {
       setLoading(true);
       setError("");
-      const res = await axios.get(`https://infohub-backend.onrender.com/api/currency?amount=${amount}`);
+      const res = await axios.get(`https://infohub-challenge-6mlj.onrender.com/api/currency?amount=${amount}`);
       setData(res.data);
     } catch {
       setError("Conversion failed.");
