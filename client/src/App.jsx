@@ -17,7 +17,7 @@ function App() {
   return (
     <div className="app-container">
       <div className="app-content">
-        <h1 className="app-title">🌍 InfoHub</h1>
+        <h1 className="app-title">InfoHub</h1>
 
         <div className="tabs">
           {tabs.map(tab => (
